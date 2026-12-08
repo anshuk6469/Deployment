@@ -13,7 +13,7 @@ jobs:
     steps:
       - name: "Say Hello Mona it's Monday"
         if: ${{ env.DAY_OF_WEEK == 'Monday' }}
-        run: echo "$Greeting ${{ vars.USER_NAME }}. Today is $DAY_OF_WEEK!"
+        run: echo "$Greeting ${{ vars.USER_NAME }} and your password is ${{ secrets.USER_PASSWORD }}. Today is $DAY_OF_WEEK!"
       
       - name: "Say Hello Mona it's Monday"
         if: ${{ env.DAY_OF_WEEK == 'Monday' }}
