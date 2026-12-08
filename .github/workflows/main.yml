@@ -13,14 +13,12 @@ jobs:
     steps:
       - name: "Say Hello Mona it's Monday"
         if: ${{ env.DAY_OF_WEEK == 'Monday' }}
-        run: echo "$Greeting $First_Name. Today is $DAY_OF_WEEK!"
-        env:
-          First_Name: Mona
+        run: echo "$Greeting ${{ vars.USER_NAME }}. Today is $DAY_OF_WEEK!"
+      
       - name: "Say Hello Mona it's Monday"
         if: ${{ env.DAY_OF_WEEK == 'Monday' }}
-        run: echo "$Greeting $First_Name. Today is $DAY_OF_WEEK!"
-        env:
-          First_Name: Deep
+        run: echo "$Greeting ${{ vars.USER_NAME }}  . Today is $DAY_OF_WEEK!"
+    
   goodbye_job:
     runs-on: ubuntu-latest
     env:
@@ -28,11 +26,9 @@ jobs:
     steps:
       - name: "Say Hello Mona it's Monday"
         if: ${{ env.DAY_OF_WEEK == 'Monday' }}
-        run: echo "$Greeting $First_Name. Today is $DAY_OF_WEEK!"
-        env:
-          First_Name: Mona
+        run: echo "$Greeting ${{ vars.USER_NAME }} . Today is $DAY_OF_WEEK!"
+       
       - name: "Say Hello Mona it's Monday"
         if: ${{ env.DAY_OF_WEEK == 'Monday' }}
-        run: echo "$Greeting $First_Name. Today is $DAY_OF_WEEK!"
-        env:
-          First_Name: Deep
+        run: echo "$Greeting ${{ vars.USER_NAME }} . Today is $DAY_OF_WEEK!"
+       
